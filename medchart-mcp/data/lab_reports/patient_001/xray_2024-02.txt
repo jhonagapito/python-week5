@@ -1,0 +1,13 @@
+CHEST X-RAY REPORT
+Patient: Alice Garcia (patient_001)
+Study date: 2024-02-08
+Ordering provider: Dr. Smith
+
+Technique: PA and lateral views.
+Findings:
+  - Heart size at the upper limit of normal.
+  - No focal consolidation, effusion, or pneumothorax.
+  - Pulmonary vasculature unremarkable.
+  - Mild degenerative changes of the thoracic spine.
+
+Impression: No acute cardiopulmonary process. Stable cardiac silhouette.

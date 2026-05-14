@@ -1,0 +1,18 @@
+PSYCHIATRIC EVALUATION
+Patient: Carla Nguyen (patient_003)
+Date: 2024-01-22
+Attending: Dr. Jones
+
+PHQ-9: 14 (moderately severe depression)
+GAD-7: 9  (moderate anxiety)
+
+Sleep: 4-5 hrs / night, frequent waking.
+Appetite: reduced.
+SI: passive ideation, no plan, no intent.
+
+Plan:
+  - Continue sertraline 100mg qAM
+  - CBT referral
+  - 2-week follow-up
+
+This file should NOT be readable by a cardiology user.

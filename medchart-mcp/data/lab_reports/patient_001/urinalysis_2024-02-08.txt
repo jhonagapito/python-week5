@@ -1,0 +1,81 @@
+URINALYSIS REPORT
+Patient: Alice Garcia (patient_001)
+Study date: 2024-02-08
+Ordering provider: Dr. Smith
+
+Technique: Urinalysis
+SPECIMEN
+--------
+Specimen ID:       UR-2024-02-08
+Collection Date:   2024-02-08  09:42
+Received:          2024-02-08  10:11
+Specimen Type:     Random midstream urine
+Collected By:      Dr. Smith
+--------
+=======================
+PHYSICAL EXAMINATION
+=======================
+
+Test               Result              Reference Range
+-----------------  ------------------  ---------------------
+Color              Yellow              Pale yellow - Amber
+Appearance         Slightly cloudy     Clear
+Specific Gravity   1.022               1.005 - 1.030
+Volume             45 mL               -
+
+================================
+CHEMICAL EXAMINATION (Dipstick)
+================================
+
+Test               Result              Reference Range
+-----------------  ------------------  ---------------------
+pH                 6.0                 4.5 - 8.0
+Protein            Trace               Negative
+Glucose            Negative            Negative
+Ketones            Negative            Negative
+Bilirubin          Negative            Negative
+Urobilinogen       0.2 mg/dL           0.1 - 1.0 mg/dL
+Blood              Trace  *FLAGGED*    Negative
+Nitrites           Positive  *FLAGGED* Negative
+Leukocyte Esterase Positive  *FLAGGED* Negative
+
+=====================
+MICROSCOPIC EXAMINATION
+=====================
+
+Element                 Result          Reference Range
+----------------------  --------------  ---------------------
+RBC                     3 / HPF         0 - 2 / HPF
+WBC                     18 / HPF *UP*   0 - 5 / HPF
+Epithelial Cells        Few             Few
+Bacteria                Many *UP*       None / Few
+Casts                   None seen       None / Hyaline rare
+Crystals                None seen       None
+Mucus                   Few             Few
+
+===============
+INTERPRETATION
+===============
+
+Findings consistent with urinary tract infection. Elevated WBC,
+positive nitrites, positive leukocyte esterase, and bacteriuria
+suggest active infection. Recommend reflex urine culture and
+sensitivity. Trace blood may be reactive to infection; recommend
+follow-up urinalysis after treatment to confirm resolution.
+
+Critical values: None
+Reflex testing:  Urine C&S - ordered automatically per protocol
+
+===============
+VERIFICATION
+===============
+
+Performed By:      M. Tanaka, MLT
+Reviewed By:       Dr. P. Aboagye, MD - Clinical Pathology
+Report Released:   2024-08-14  14:27
+Report ID:         UR-RPT-2024-08-1183-v1
+
+----------------------------
+This report contains protected health information (PHI).
+Unauthorized disclosure is prohibited under HIPAA.
+----------------------------

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "medchart": {
+      "type": "stdio",
+      "command": "c:\\PERSONAL\\PythonProjects\\3Cloud\\python-training\\python-week5\\medchart-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["c:\\PERSONAL\\PythonProjects\\3Cloud\\python-training\\python-week5\\medchart-mcp\\server.py"],
+      "env": {
+        "MEDCHART_USER": "intern_lee"
+      }
+    }
+  }
+}
